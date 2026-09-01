@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gran Hotel Campestre</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <header class="navbar navbar-expand-lg fixed-top header px-4 navbar-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand text-white d-flex align-items-center" href="#">
+      <img src="images/hotel logo.png" alt="Logo" height="50" class="me-2">
+      <span class="fw-bold fs-5">GRAN HOTEL CAMPESTRE</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menuPrincipal">
+      <ul class="navbar-nav ms-auto gap-lg-4">
+        <li class="nav-item"><a class="nav-link text-white fw-semibold" href="habitaciones.html">HABITACIONES</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#nosotros">NOSOTROS</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#ubicanos">UBÍCANOS</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-semibold" href="reservacion.html">RESERVACIONES</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-semibold" href="restaurante.html"> <img src="images/la bamba logo.png" alt="logo restaurante" height="60">RESTAURANTE</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+    <div id="heroCarousel" class="carousel slide carousel-fade position-relative" data-bs-ride="carousel" data-bs-interval="4000">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/piscina.jpg" class="d-block w-100 vh-100 vw-100 object-fit-cover"  alt="Piscina">
+    </div>
+    <div class="carousel-item">
+      <img src="images/desayuno.jpg" class="d-block w-100 vh-100 vw-100 object-fit-cover" alt="Desayunos incluidos en restaurante0">
+    </div>
+    <div class="carousel-item">
+      <img src="images/jardin.jpg" class="d-block w-100 vh-100 object-fit-cover" alt="Vistas exteriores">
+    </div>
+    <div class="carousel-item">
+      <img src="images/habitacion3.jpg" class="d-block w-100 vh-100 object-fit-cover" alt="Vistas exteriores">
+    </div>
+  </div>
+
+  <div class="position-absolute bottom-0 start-0 p-5 text-white z-2">
+    <img src="images/hotel logo.png" height="100" alt="Hotel logo">
+    <h1 class="display-3 fw-bold tracking-wide">GRAN HOTEL CAMPESTRE</h1>
+    <p class="fs-6 mb-1">CELAYA, GUANAJUATO</p>
+    <p class="small opacity-75">+52 (461) 123 4567 | Boulevard Adolfo Lopez Mateos #1256, Celaya</p>
+  </div>
+</div>
+
+<main class="container my-5">
+    <section>
+        <article>
+          <h2 class="text-center mb-4" id="fuente1">LUJO TODO INCLUIDO, EL MEJOR DE TODO EL BAJIO</h2>
+          <p id="fuente2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Neque labore, ipsum sed rem blanditiis iure in laboriosam, repudiandae temporibus eveniet, veritatis earum maxime optio dicta explicabo officiis vel fugiat minus.</p>
+        </article>
+
+<div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/habitacion1.jpeg" class="d-block w-100" alt="habitacion ejecutiva">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 id="black">Habitación turista</h5>
+        <p id="black">Habitación estándar rodeada de jardines</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/ejecutiva.jpg" class="d-block w-100" alt="habitacion ejecutiva">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 id="black">Habitación ejecutiva</h5>
+        <p id="black">Habitación amplia hasta para 2 personas con acceso a piscina</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/presidencial.jpg" class="d-block w-100" alt="habitacion presidencial">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 id="black">Habitación presidencial</h5>
+        <p id="black">Habitación muy amplia para varias personas, de dos pisos muy chachi pistachi</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+   <section id="nosotros" class="my-5">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold display-6">Sobre Nosotros</h2>
+        <p class="text-muted">Mas de 30 años de tradicion y descanso en Celaya</p>
+    </div>
+    <div class="card border-0 shadow-sm bg-light mb-4">
+        <div class="card-body p-4 p-md-5">
+            <h3 class="card-title h4 text-dark mb-3">Nuestra Historia</h3>
+            <p class="card-text text-secondary lh-lg mb-0">
+                Nacimos hace más de tres décadas con el sueño de crear un oasis de paz y serenidad en el corazón del Bajío. En Celaya, una ciudad con profunda riqueza cultural e histórica, abrimos nuestras puertas para ofrecer un refugio donde la frescura del campo y la sombra de nuestros árboles hicieran pausar el ritmo de la vida cotidiana.
+                <br><br>
+                Lo que comenzó como un proyecto familiar se ha transformado, tras más de 30 años de trayectoria, en un punto de encuentro lleno de tradición para distintas generaciones de huéspedes. Cada rincón de nuestros jardines, la arquitectura de estilo colonial y los atardeceres dorados guardan memorias de bodas, descansos de fin de semana y reencuentros memorables.
+            </p>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <h3 class="card-title h4 mb-0">Misión</h3>
+                    </div>
+                    <p class="card-text text-secondary lh-base">
+                        Ofrecer una experiencia de descanso, confort y conexión con la naturaleza en un ambiente campestre único en Celaya. Nos dedicamos a brindar una hospitalidad cálida, humana y personalizada, respaldada por más de tres décadas de tradición.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <h3 class="card-title h4 mb-0">Visión</h3>
+                    </div>
+                    <p class="card-text text-secondary lh-base">
+                        Consolidarnos como el hotel campestre referente en el Bajío mexicano, reconocido por nuestra excelencia en el servicio, la preservación de nuestro entorno verde y el arraigo cultural a lo largo de nuestra historia.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="ubicanos" class="my-5">
+    <div class="text-center mb-4">
+        <h2 class="fw-bold display-6">Visítanos</h2>
+    </div>
+
+    <div class="row g-4 align-items-stretch">
+        <div class="col-lg-5">
+            <div class="card border-0 shadow-sm h-100 p-3">
+                <div class="card-body d-flex flex-column justify-content-between">
+                    <div>
+                        <h3 class="card-title h4 fw-bold mb-4 text-dark">Contacto y Ubicacion</h3>
+                        
+                        <div class="d-flex align-items-start mb-3">
+                            <div>
+                                <strong>Direccion:</strong>
+                                <span class="text-secondary"><em>Boulevard Adolfo López Mateos #1256, Celaya, Guanajuato.</em></span>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-start mb-3">
+                            <div>
+                                <strong>Telefon:</strong>
+                                <span class="text-secondary"><em>461 139 1273</em></span>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-start mb-3">
+                            <div>
+                                <strong>Check in y check out:</strong>
+                                <span class="text-secondary">Check-in: | Check-out:</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-4">
+                        <a href="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3576.1555452545567!2d-100.79153302503661!3d20.517798505132646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842cb07d55e0f069%3A0xd8a94c208a5cc1b5!2sGran%20Hotel%20Campestre!5e1!3m2!1ses-419!2smx!4v1787932271214!5m2!1ses-419!2smx" target="_blank" class="btn btn-dark w-100 py-2">
+                            <i class="bi bi-box-arrow-up-right me-2"></i>Abrir en Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-7">
+            <div class="card border-0 shadow-sm overflow-hidden h-100">
+                <div class="ratio ratio-4x3 h-100">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3576.1555452545567!2d-100.79153302503661!3d20.517798505132646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842cb07d55e0f069%3A0xd8a94c208a5cc1b5!2sGran%20Hotel%20Campestre!5e1!3m2!1ses-419!2smx!4v1787932271214!5m2!1ses-419!2smx" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="strict-origin-when-cross-origin">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!--Animacion del carrusel de las fotos del header ↑-->
+</body>
+</html>
