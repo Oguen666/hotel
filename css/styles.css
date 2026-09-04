@@ -1,42 +1,55 @@
+/* VARIABLES DE COLOR BASADAS EN EL LOGO */
+:root {
+    --burgundy: #9b1b22; /* Rojo tinto del logo */
+    --gold: #c5a059;     /* Dorado del logo */
+}
+
 body {
     margin: 0;
     padding: 0;
     overflow-x: hidden;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 }
 
 html {
     scroll-behavior: smooth;
 }
 
+/* =========================================
+   HEADER Y NAVBAR
+========================================= */
 header {
-    background-color: rgba(4, 4, 4, 0.827);
-    backdrop-filter: blur(4px);
-    z-index: 1030;
+    background-color: rgba(10, 10, 10, 0.65) !important;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    transition: background-color 0.3s ease;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-.carousel-fade .carousel-item {
-    transition-duration: 0.7s;
+.brand-text {
+    letter-spacing: 1px;
 }
-
 
 .navbar-nav .nav-link {
     position: relative;
     transition: color 0.3s ease;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
 }
 
 .navbar-nav .nav-link:hover {
-    color: #cccccc !important;
+    color: var(--gold) !important;
 }
 
-
+/* Efecto de linea debajo de los links */
 .navbar-nav .nav-link::after {
     content: '';
     position: absolute;
     width: 0;
     height: 2px;
-    bottom: 2px;
+    bottom: 0px;
     left: 0;
-    background-color: #ffffff;
+    background-color: var(--gold);
     transition: width 0.3s ease-in-out;
 }
 
@@ -44,18 +57,89 @@ header {
     width: 100%;
 }
 
-#black{
-    color: black;
+/* =========================================
+   BOTONES Y COLORES PERSONALIZADOS
+========================================= */
+.btn-gold {
+    background-color: var(--gold);
+    border-color: var(--gold);
+    transition: all 0.3s ease;
 }
 
-#fuente1{
-    font-family: "Archivo Black", sans-serif;
-  font-weight: 400;
-  font-style: normal;
+.btn-gold:hover {
+    background-color: #b38f4d; /* un dorado mas oscuro */
+    border-color: #b38f4d;
+    transform: translateY(-2px);
 }
 
-#fuente2{
+.text-gold { color: var(--gold) !important; }
+.text-burgundy { color: var(--burgundy) !important; }
+.bg-burgundy { background-color: var(--burgundy) !important; }
+.bg-gold { background-color: var(--gold) !important; }
+
+.hover-gold:hover {
+    color: var(--gold) !important;
+    opacity: 1 !important;
+}
+
+/* =========================================
+   CARRUSEL PRINCIPAL (HERO)
+========================================= */
+.carousel-fade .carousel-item {
+    transition-duration: 0.9s; /* Transición un poco más suave */
+}
+
+/* Oscurece un poco las imagenes del carrusel para que resalte el texto */
+.overlay-dark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); 
+    z-index: 1;
+}
+
+.bg-gradient-bottom {
+    background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 100%);
+}
+
+.tracking-wide {
+    letter-spacing: 3px;
+}
+
+.drop-shadow {
+    filter: drop-shadow(0px 4px 6px rgba(0,0,0,0.5));
+}
+
+/* =========================================
+   EFECTOS DE LAS CARDS (HABITACIONES)
+========================================= */
+.room-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.room-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 1rem 3rem rgba(0,0,0,0.15) !important;
+}
+
+/* =========================================
+   FONDO SUTIL (ESTILO MÁRMOL/CUARZO)
+========================================= */
+.bg-marble {
+    /* Un color solido crema/hueso muy suave que simula la calidez del cuarzo */
+    background-color: #faf9f6; 
+    /* Si consigues una imagen de textura de mármol sutil, puedes descomentar esto: */
+    /* background-image: url('../images/textura-marmol.png'); */
+    /* background-size: cover; */
+    /* background-blend-mode: multiply; */
+}
+
+/* =========================================
+   FUENTES PERSONALIZADAS
+========================================= */
+#fuente1, #fuente2 {
     font-family: "Archivo Black", sans-serif;
-  font-weight: 400;
-  font-style: normal;
 }
