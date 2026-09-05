@@ -1,7 +1,6 @@
-/* VARIABLES DE COLOR BASADAS EN EL LOGO */
 :root {
-    --burgundy: #9b1b22; /* Rojo tinto del logo */
-    --gold: #c5a059;     /* Dorado del logo */
+    --burgundy: #9b1b22; 
+    --gold: #c5a059;     
 }
 
 body {
@@ -15,9 +14,6 @@ html {
     scroll-behavior: smooth;
 }
 
-/* =========================================
-   HEADER Y NAVBAR
-========================================= */
 header {
     background-color: rgba(10, 10, 10, 0.65) !important;
     backdrop-filter: blur(8px);
@@ -41,7 +37,6 @@ header {
     color: var(--gold) !important;
 }
 
-/* Efecto de linea debajo de los links */
 .navbar-nav .nav-link::after {
     content: '';
     position: absolute;
@@ -57,9 +52,6 @@ header {
     width: 100%;
 }
 
-/* =========================================
-   BOTONES Y COLORES PERSONALIZADOS
-========================================= */
 .btn-gold {
     background-color: var(--gold);
     border-color: var(--gold);
@@ -82,14 +74,12 @@ header {
     opacity: 1 !important;
 }
 
-/* =========================================
-   CARRUSEL PRINCIPAL (HERO)
-========================================= */
+
 .carousel-fade .carousel-item {
     transition-duration: 0.9s; /* Transición un poco más suave */
 }
 
-/* Oscurece un poco las imagenes del carrusel para que resalte el texto */
+
 .overlay-dark {
     position: absolute;
     top: 0;
@@ -112,9 +102,6 @@ header {
     filter: drop-shadow(0px 4px 6px rgba(0,0,0,0.5));
 }
 
-/* =========================================
-   EFECTOS DE LAS CARDS (HABITACIONES)
-========================================= */
 .room-card {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     cursor: pointer;
@@ -125,21 +112,10 @@ header {
     box-shadow: 0 1rem 3rem rgba(0,0,0,0.15) !important;
 }
 
-/* =========================================
-   FONDO SUTIL (ESTILO MÁRMOL/CUARZO)
-========================================= */
 .bg-marble {
-    /* Un color solido crema/hueso muy suave que simula la calidez del cuarzo */
     background-color: #faf9f6; 
-    /* Si consigues una imagen de textura de mármol sutil, puedes descomentar esto: */
-    /* background-image: url('../images/textura-marmol.png'); */
-    /* background-size: cover; */
-    /* background-blend-mode: multiply; */
 }
 
-/* =========================================
-   FUENTES PERSONALIZADAS
-========================================= */
 #fuente1, #fuente2 {
     font-family: "Archivo Black", sans-serif;
 }
