@@ -1,0 +1,48 @@
+:root {
+    --burgundy: #9b1b22;
+    --gold: #c5a059;
+    --red-custom: #c92a2a;
+}
+
+.top-bar-contact { gap: 1.5rem; }
+.top-bar-mobile-wrap { width: 100%; max-width: 400px; margin: 0 auto; }
+.phone-divider { border-left: 1px solid #555; }
+.logo-nav { max-height: 40px; }
+
+.btn-brand-red {
+    background-color: var(--red-custom) !important;
+    color: white !important;
+    border: none;
+}
+.btn-brand-red:hover {
+    background-color: #a72323 !important;
+}
+.text-gold { color: var(--gold) !important; }
+.hover-gold:hover { color: var(--gold) !important; }
+
+.footer-link {
+    color: rgba(255, 255, 255, 0.75);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.footer-link:hover {
+    color: var(--gold);
+}
+.social-icon {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 1.25rem;
+    transition: color 0.3s ease;
+}
+.social-icon:hover {
+    color: var(--gold);
+}
+
+.opacity-75 { opacity: 0.75; }
+.opacity-50 { opacity: 0.5; }
+.gap-1 { gap: 1rem; }
+.gap-05 { gap: 0.5rem; }
+.divider-footer { 
+    background-color: rgba(255, 255, 255, 0.1); 
+    height: 1px; 
+    border: none; 
+}
