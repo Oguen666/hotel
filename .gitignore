@@ -1,0 +1,8 @@
+﻿/vendor/
+/public/uploads/*
+!/public/uploads/.gitkeep
+.env
+.DS_Store
+Thumbs.db
+app/config/database.php
+app/config/paypal.php

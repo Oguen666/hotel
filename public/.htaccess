@@ -1,0 +1,9 @@
+RewriteEngine On
+
+DirectorySlash Off
+
+RewriteRule ^api/([a-zA-Z0-9_-]+)/?$ api/$1/index.php [QSA,L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
