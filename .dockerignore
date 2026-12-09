@@ -1,0 +1,7 @@
+﻿/vendor/
+/public/uploads/*
+!/public/uploads/.gitkeep
+.git
+.env
+app/config/database.php
+app/config/paypal.php
